@@ -19,7 +19,7 @@
 
 ### 👋 Sobre mí
 
-Analista de Datos y Programador Backend con **más de 9 años de experiencia** en la Universidad Nacional de San Luis (UNSL). Me especializo en transformar registros institucionales complejos en tableros interactivos e información estratégica para la toma de decisiones, combinando **SQL, Python, Power BI, Google Cloud e Inteligencia Artificial aplicada**.
+Analista de Datos y Programador Backend con **más de 9 años de experiencia** en la Universidad Nacional de San Luis (UNSL). Me especializo en transformar registros institucionales complejos en tableros interactivos e información estratégica para la toma de decisiones, combinando **SQL, Python, Power BI e Inteligencia Artificial aplicada**.
 
 ---
 
@@ -37,16 +37,15 @@ Analista de Datos y Programador Backend con **más de 9 años de experiencia** e
 
 #### 📈 Data Analytics, BI & Cloud
 
-* **Visualización y BI:** `Power BI` · `Looker Studio`
-* **Cloud & Ingeniería de Datos:** `Google BigQuery` · `Dataflow` · `Python`
+* **Visualización y BI:** `Power BI` · `Looker Studio` · `Tableau`
 
 #### 🗄️ Bases de Datos & Backend
 
-* **Motores & Backend:** `PostgreSQL` · `MySQL` · `PHP` · `Moodle`
+* **Motores & Backend:** `PostgreSQL` · `MySQL` · `PHP`· `Python`
 
 #### 🏛️ Ecosistema Institucional & QA
-* **Sistemas Universitarios:** Administración, integración y extracción de datos en `SIU-Guaraní`, `SIU-Wichi`, `SIU-Kolla` y `SIU-SUDOCU`.
-* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación `CONEAU`, e integración de flujos con `IA Aplicada`.
+* **Sistemas Universitarios:** Administración, integración y extracción de datos en `SIU-Guaraní`, `SIU-Wichi`, `SIU-Kolla`, `SIU-Araucano` y `SUDOCU`.
+* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación `CONEAU`.
 
 
 #### 🏛️ Ecosistema Institucional & QA
