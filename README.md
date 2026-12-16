@@ -3,17 +3,17 @@
   <img src="./banner.png" alt="Mariano Nicolás Saitua - Data Analyst & Backend Developer" width="100%" />
 </p>
 
-<p align="center">
+ <!--<p align="center">
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:marianosaitua@gmail.com">
     <img src="https://shields.io" alt="Email" />
   </a>
-  <a href="https://github.com" target="_blank">
+ <a href="https://github.com" target="_blank">
     <img src="https://shields.io" alt="Ubicación" />
-  </a>
-</p>
+ </a>
+</p> -->
 
 ---
 
@@ -36,17 +36,18 @@ Analista de Datos y Programador Backend con **más de 9 años de experiencia** e
 ### 🛠️ Stack Tecnológico
 
 #### 📈 Data Analytics, BI & Cloud
-![Power BI](https://shields.io)
-![Looker Studio](https://shields.io)
-![Google BigQuery](https://shields.io)
-![Dataflow](https://shields.io)
-![Python](https://shields.io)
+
+* **Visualización y BI:** `Power BI` · `Looker Studio`
+* **Cloud & Ingeniería de Datos:** `Google BigQuery` · `Dataflow` · `Python`
 
 #### 🗄️ Bases de Datos & Backend
-![PostgreSQL](https://shields.io)
-![MySQL](https://shields.io)
-![PHP](https://shields.io)
-![Moodle](https://shields.io)
+
+* **Motores & Backend:** `PostgreSQL` · `MySQL` · `PHP` · `Moodle`
+
+#### 🏛️ Ecosistema Institucional & QA
+* **Sistemas Universitarios:** Administración, integración y extracción de datos en `SIU-Guaraní`, `SIU-Wichi`, `SIU-Kolla` y `SIU-SUDOCU`.
+* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación `CONEAU`, e integración de flujos con `IA Aplicada`.
+
 
 #### 🏛️ Ecosistema Institucional & QA
 * **Sistemas Universitarios:** Administración, integración y extracción de datos en **SIU-Guaraní, SIU-Wichi, SIU-Kolla y SIU-SUDOCU**.
