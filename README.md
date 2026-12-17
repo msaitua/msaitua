@@ -3,23 +3,11 @@
   <img src="./banner.png" alt="Mariano Nicolás Saitua - Data Analyst & Backend Developer" width="100%" />
 </p>
 
- <!--<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="mailto:marianosaitua@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
- <a href="https://github.com" target="_blank">
-    <img src="https://shields.io" alt="Ubicación" />
- </a>
-</p> -->
-
 ---
 
 ### 👋 Sobre mí
 
-Analista de Datos y Programador Backend con **más de 9 años de experiencia** en la Universidad Nacional de San Luis (UNSL). Me especializo en transformar registros institucionales complejos en tableros interactivos e información estratégica para la toma de decisiones, combinando **SQL, Python, Power BI e Inteligencia Artificial aplicada**.
+Analista de Datos y Programador Backend con **más de 9 años de experiencia** en la Universidad Nacional de San Luis (UNSL). Me especializo en transformar registros institucionales complejos en tableros interactivos e información estratégica para la toma de decisiones, combinando **SQL, Python, R, Power BI e Inteligencia Artificial aplicada**.
 
 ---
 
@@ -27,9 +15,10 @@ Analista de Datos y Programador Backend con **más de 9 años de experiencia** e
 
 | Proyecto | Enfoque & Stack | Escala / Impacto |
 | :--- | :--- | :--- |
-| **[Registro Histórico de Egresados UNSL (1976–2025)](https://github.com)** | `SQL` `Análisis Histórico` `Visualización` | Procesamiento y análisis evolutivo de **18.708 egresados** desagregados por carrera y facultad. |
-| **[Censo Estudiantil UNSL 2021](https://github.com)** | `Data Analytics` `Estadística` `Reportes Web` | Relevamiento sobre conectividad, dispositivos, evaluación de cursada virtual y preferencias de modalidad. |
-| **[Censo Estudiantil UNSL 2020](https://github.com)** | `EDA` `Limpieza de Datos` `Dashboard` | Análisis integral de **10.314 respuestas** estudiantiles durante el período de aislamiento (ASPO). |
+| **[Salario Real en Argentina (2016–2026)](https://github.com/msaitua/salario-real-argentina)** | `R` `tidyverse` `ggplot2` `API datos.gob.ar` | Deflactación del índice de salarios del INDEC con el IPC: **117 meses**, por sector (registrado, público y no registrado). |
+| **[Registro Histórico de Egresados UNSL (1976–2025)](URL_DEL_PROYECTO)** | `SQL` `Análisis Histórico` `Visualización` | Procesamiento y análisis evolutivo de **18.708 egresados** desagregados por carrera y facultad. |
+| **[Censo Estudiantil UNSL 2021](URL_DEL_PROYECTO)** | `Data Analytics` `Estadística` `Reportes Web` | Relevamiento sobre conectividad, dispositivos, evaluación de cursada virtual y preferencias de modalidad. |
+| **[Censo Estudiantil UNSL 2020](URL_DEL_PROYECTO)** | `EDA` `Limpieza de Datos` `Dashboard` | Análisis integral de **10.314 respuestas** estudiantiles durante el período de aislamiento (ASPO). |
 
 ---
 
@@ -38,22 +27,28 @@ Analista de Datos y Programador Backend con **más de 9 años de experiencia** e
 #### 📈 Data Analytics, BI & Cloud
 
 * **Visualización y BI:** `Power BI` · `Looker Studio` · `Tableau`
+* **Análisis de datos:** `R (tidyverse, ggplot2)` · `Python (Pandas)`
 
 #### 🗄️ Bases de Datos & Backend
 
-* **Motores & Backend:** `PostgreSQL` · `MySQL` · `PHP`· `Python`
+* **Motores:** `PostgreSQL` · `MySQL`
+* **Lenguajes:** `SQL` · `Python` · `PHP`
 
 #### 🏛️ Ecosistema Institucional & QA
+
 * **Sistemas Universitarios:** Administración, integración y extracción de datos en `SIU-Guaraní`, `SIU-Wichi`, `SIU-Kolla`, `SIU-Araucano` y `SUDOCU`.
-* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación `CONEAU`.
-
-
-#### 🏛️ Ecosistema Institucional & QA
-* **Sistemas Universitarios:** Administración, integración y extracción de datos en **SIU-Guaraní, SIU-Wichi, SIU-Kolla y SIU-SUDOCU**.
-* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación **CONEAU**, e integración de flujos con **IA Aplicada**.
+* **Calidad y Procesos:** Testing QA, evaluación institucional y acreditación `CONEAU`, e integración de flujos con **IA aplicada**.
 
 ---
 
 ### 📌 En qué estoy trabajando actualmente
-* 🚀 Profundizando en arquitecturas de datos en **Google Cloud (BigQuery & Dataflow)** y modelado avanzado en **Power BI**.
+
+* 📈 Profundizando en **R (tidyverse, ggplot2)** con proyectos de datos abiertos de Argentina.
+* 🚀 Explorando arquitecturas de datos en **Google Cloud (BigQuery & Dataflow)** y modelado avanzado en **Power BI**.
 * 🤖 Aplicando **IA Generativa** para automatizar análisis exploratorios, documentación técnica y reportes ejecutivos.
+
+---
+
+### 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/msaitua/)
